@@ -15,3 +15,14 @@ You can now add 2 views in window -> show view -> Other... -> ANTLR4, one is to 
 
 # Intelij IDEA
 
+Use the plugin https://plugins.jetbrains.com/plugin/7358-antlr-v4
+
+Feature list:
+* syntax highlighting
+* syntax error checking
+* semantic error checking
+* navigation window
+* goto-declaration
+* find usages
+* rename tokens
+* rename rules
